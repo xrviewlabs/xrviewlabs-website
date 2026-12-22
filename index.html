@@ -1,165 +1,212 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="XR View Labs develops immersive technology across virtual, augmented, and mixed reality. Explore the Human Anatomy project.">
-  <meta name="theme-color" content="#ffffff">
-  <title>XR View Labs | Immersive Technology</title>
-  <link rel="canonical" href="https://xrviewlabs.com/">
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
-  <script>
-    if (/^https?:$/.test(location.protocol) && location.pathname.endsWith('/index.html')) {
-      const cleanUrl = new URL('./', location.href);
-      cleanUrl.search = location.search;
-      cleanUrl.hash = location.hash;
-      location.replace(cleanUrl);
-    }
-  </script>
+  <meta name="description" content="XR VIEW LABS creates immersive AR, VR, MR, WebXR and 3D experiences for anatomy education and industrial training.">
+  <meta name="theme-color" content="#fafbfc">
+  <title>XR VIEW LABS — Extended Reality Studio</title>
+  <link rel="icon" href="assets/mark.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer=""></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="./" aria-label="XR View Labs home">
-        <span class="brand-mark" aria-hidden="true"><img src="assets/xr-view-labs-logo.webp" alt=""></span>
-        <span>XR VIEW LABS</span>
-      </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="./" aria-current="page">Home</a>
-        <a href="#human-anatomy">Human Anatomy</a>
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="XR VIEW LABS home"><img src="assets/mark.png" width="35" height="35" alt=""><span>XR VIEW LABS</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="menu-lines" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="#studio" data-section="studio">Studio</a>
+        <a href="#anatomy" data-section="anatomy">Anatomy XR</a>
+        <a href="#work" data-section="work">Projects</a>
+        <a class="button button-small nav-contact" href="#contact" data-section="contact">Get in touch</a>
       </nav>
-      <a class="header-policy" href="privacy-policy/">Privacy Policy <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="home-title">
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">Immersive Technology <span aria-hidden="true">•</span> VR <span aria-hidden="true">•</span> AR <span aria-hidden="true">•</span> MR <span aria-hidden="true">•</span> WebXR <span aria-hidden="true">•</span> Web AR</p>
-          <h1 id="home-title">Immersive technology for <em>learning.</em></h1>
-          <p class="intro">XR View Labs develops virtual, augmented, and mixed reality experiences. Explore our Human Anatomy project for Meta Quest.</p>
-          <div class="actions">
-            <a class="button button-primary" href="#human-anatomy">Explore Human Anatomy <span aria-hidden="true">→</span></a>
-            <a class="button button-outline" href="#about">About XR View Labs</a>
-          </div>
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Beyond reality.<br><em>Beyond imagination.</em></h1>
+        <p class="hero-description">Immersive technology and creative solutions across AR, VR, MR, WebXR and 3D content for anatomy education and hands-on training.</p>
+        <div class="actions">
+          <a class="button" href="#work">Explore projects</a>
+          <a class="button button-outline" href="#anatomy">Discover Anatomy XR</a>
         </div>
-        <figure class="hero-art">
-          <img src="assets/anatomy-model.webp" alt="An anatomical illustration showing the muscles and blood vessels of the head and upper body" width="1254" height="1254" fetchpriority="high">
+      </div>
+      <figure class="hero-visual">
+        <img src="assets/xr-view-labs-banner.webp" alt="XR VIEW LABS artwork showing augmented, virtual and mixed reality, cloud XR, WebXR and 3D content" width="2048" height="512" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="feature" id="anatomy" aria-labelledby="anatomy-title" data-active-showcase="anatomy">
+      <div class="anatomy-video-background" data-showcase-video="anatomy" aria-hidden="true">
+        <div class="anatomy-video-panel"><video autoplay muted loop playsinline preload="metadata" tabindex="-1" src="https://d27qp8xvfq1s43.cloudfront.net/Human%20Anatomy%20XR%20-%20Meta%20Store_marketing%20video2.mp4"></video></div>
+        <div class="anatomy-video-panel"><video autoplay muted loop playsinline preload="metadata" tabindex="-1" src="https://d27qp8xvfq1s43.cloudfront.net/HumanAnatomy_Metastore_XrViewLabs.mp4"></video></div>
+      </div>
+      <div class="anatomy-video-background surgery-video-background" data-showcase-video="surgery" aria-hidden="true" hidden>
+        <div class="anatomy-video-panel"><video muted loop playsinline preload="none" tabindex="-1" data-src="https://d27qp8xvfq1s43.cloudfront.net/surgery%20sim%20video.mp4" poster="assets/surgical.webp"></video></div>
+      </div>
+      <button type="button" class="anatomy-motion-toggle" aria-label="Pause background videos" title="Pause background videos"><span aria-hidden="true" class="motion-icon"></span><span class="sr-only">Pause background videos</span></button>
+      <div class="shell feature-grid" data-showcase-content="anatomy">
+        <figure class="feature-visual">
+          <img src="assets/human-anatomy-xr-cover.webp" alt="Human Anatomy XR official cover artwork, showing the anatomy museum, full-body model, skeletal and organ exhibits and interactive displays" width="2048" height="1152" loading="lazy">
         </figure>
-      </div>
-    </section>
-
-    <section class="wrap projects section" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <article class="project" id="human-anatomy">
-        <div class="project-media" id="anatomy-media">
-          <div class="project-media-window">
-            <div class="project-media-track">
-              <div class="project-poster" id="anatomy-poster">
-                <img src="assets/human-anatomy.webp" alt="Human Anatomy project artwork" width="1000" height="1000" loading="lazy">
-              </div>
-              <div class="project-video" id="anatomy-video-player" inert>
-                <div class="project-video-frame" id="anatomy-video-frame"></div>
-                <a class="text-link" href="https://www.youtube.com/watch?v=dHQOuCrtSy8">Watch on YouTube</a>
-              </div>
-            </div>
+        <div class="feature-copy">
+          <p class="eyebrow">Featured experience</p>
+          <div class="app-heading"><img class="app-icon" src="assets/human-anatomy-xr-icon.webp" alt="Human Anatomy XR application icon" width="512" height="512"><h2 id="anatomy-title">Human<br>Anatomy XR</h2></div>
+          <p class="feature-deck">Step inside an immersive anatomy museum and explore the human body in 3D. Examine muscles, bones, organs and brain structures using VR and mixed reality on Meta Quest.</p>
+          <div class="feature-selector" data-tabs="">
+            <nav class="feature-tabs" aria-label="Anatomy features" role="tablist">
+              <a href="#anatomy-explore" id="anatomy-explore-tab" role="tab" aria-controls="anatomy-explore" aria-selected="true" tabindex="0">Explore</a>
+              <a href="#anatomy-interact" id="anatomy-interact-tab" role="tab" aria-controls="anatomy-interact" aria-selected="false" tabindex="-1">Interact</a>
+              <a href="#anatomy-listen" id="anatomy-listen-tab" role="tab" aria-controls="anatomy-listen" aria-selected="false" tabindex="-1">Listen</a>
+            </nav>
+            <div class="feature-panel" id="anatomy-explore" role="tabpanel" aria-labelledby="anatomy-explore-tab" tabindex="0"><p>Move between body systems and isolate individual structures to see how they fit together.</p></div>
+            <div class="feature-panel" id="anatomy-interact" role="tabpanel" aria-labelledby="anatomy-interact-tab" tabindex="0" hidden=""><p>Use tracked hands or controllers to grab, rotate, and scale models for a closer look.</p></div>
+            <div class="feature-panel" id="anatomy-listen" role="tabpanel" aria-labelledby="anatomy-listen-tab" tabindex="0" hidden=""><p>Read structure descriptions or listen to spoken explanations as you explore.</p></div>
           </div>
-          <a class="project-media-arrow" id="play-anatomy-video" href="https://www.youtube.com/watch?v=dHQOuCrtSy8" aria-label="Show Human Anatomy video" aria-controls="anatomy-video-player" aria-expanded="false"></a>
+          <div class="feature-links">
+            <a class="button button-light" href="#project-anatomy">View project</a>
+            <a class="quiet-link" href="privacy/index.html">App privacy policy</a>
+          </div>
         </div>
-        <div class="project-copy">
-          <p class="eyebrow">Meta Quest <span aria-hidden="true">·</span> VR and Mixed Reality</p>
-          <h3>Human Anatomy</h3>
-          <p>Explore the human body in virtual reality or view anatomy models in your own room with mixed reality. Use Meta Quest controllers or go controller-free with hand tracking to interact with models, open the hand menu, and move or teleport.</p>
-          <a class="text-link" href="privacy-policy/">Human Anatomy privacy policy <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="shell feature-grid surgery-feature-grid" data-showcase-content="surgery" hidden>
+        <figure class="feature-visual">
+          <img src="assets/surgical.webp" alt="Concept artwork of a modern VR surgical simulation operating room" width="1440" height="1080" loading="lazy">
+        </figure>
+        <div class="feature-copy">
+          <p class="eyebrow">Featured experience</p>
+          <div class="app-heading"><h2 id="surgery-title">VR Surgery<br>Simulation</h2></div>
+          <p class="feature-deck">Explore an immersive virtual operating room designed for surgical training research. This early-stage prototype investigates realistic tissue interaction and instrument handling in virtual reality.</p>
+          <div class="feature-selector" data-tabs>
+            <nav class="feature-tabs" aria-label="Surgical simulation features" role="tablist">
+              <a href="#surgery-explore" id="surgery-explore-tab" role="tab" aria-controls="surgery-explore" aria-selected="true" tabindex="0">Explore</a>
+              <a href="#surgery-interact" id="surgery-interact-tab" role="tab" aria-controls="surgery-interact" aria-selected="false" tabindex="-1">Interact</a>
+              <a href="#surgery-research" id="surgery-research-tab" role="tab" aria-controls="surgery-research" aria-selected="false" tabindex="-1">Research</a>
+            </nav>
+            <div class="feature-panel" id="surgery-explore" role="tabpanel" aria-labelledby="surgery-explore-tab" tabindex="0"><p>Discover a virtual operating-room environment built for immersive surgical training concepts.</p></div>
+            <div class="feature-panel" id="surgery-interact" role="tabpanel" aria-labelledby="surgery-interact-tab" tabindex="0" hidden><p>Explore research into virtual instruments and deformable tissue interaction.</p></div>
+            <div class="feature-panel" id="surgery-research" role="tabpanel" aria-labelledby="surgery-research-tab" tabindex="0" hidden><p>In development as an experimental simulation prototype, not a validated clinical training tool.</p></div>
+          </div>
+          <div class="feature-links">
+            <a class="button button-light" href="#project-surgery">View project</a>
+            <a class="quiet-link" href="#contact" data-inquiry="Simulation research inquiry">Discuss the prototype</a>
+          </div>
         </div>
-        <section class="project-features" aria-labelledby="anatomy-features">
-          <h4 id="anatomy-features">App features</h4>
-          <ul class="feature-list" role="list">
-            <li>Complete human anatomy</li>
-            <li>VR mode</li>
-            <li>Mixed reality (AR)</li>
-            <li>Controller support</li>
-            <li>Hand tracking</li>
-            <li>Brief explanations for each object</li>
-            <li>Voice narration</li>
-            <li>Hand menu</li>
-            <li>Hand locomotion</li>
-            <li>Hand teleportation</li>
-            <li>Quiz mode</li>
-            <li>X-ray scan</li>
-            <li>Tutorial guide</li>
-          </ul>
-        </section>
-      </article>
-    </section>
-
-    <section class="about-band" aria-labelledby="about">
-      <div class="wrap section about-inner">
-        <div>
-          <h2 id="about">About XR View Labs</h2>
-          <p>XR View Labs is an immersive technology studio focused on learning and exploration.</p>
-        </div>
-        <dl class="disciplines">
-          <div><dt>VR</dt><dd>Virtual reality</dd></div>
-          <div><dt>AR</dt><dd>Augmented reality</dd></div>
-          <div><dt>MR</dt><dd>Mixed reality</dd></div>
-          <div><dt>WebXR</dt><dd>Immersive web</dd></div>
-          <div><dt>Web AR</dt><dd>Browser-based AR</dd></div>
-        </dl>
       </div>
     </section>
 
-    <section class="wrap section contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <p>For project inquiries or Human Anatomy support, email <a class="text-link" href="mailto:xrviewlabs@gmail.com">xrviewlabs@gmail.com</a>.</p>
+    <section class="shell section studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-intro">
+        <div>
+          <p class="eyebrow">The studio</p>
+          <h2 id="studio-title">Built for<br>hands-on learning.</h2>
+        </div>
+        <p class="section-deck">XR VIEW LABS combines 3D art, motion design, and real-time development to help people explore subjects that are hard to grasp from a screen alone.</p>
+      </div>
+      <div class="expertise-grid">
+        <article>
+          <span class="expertise-icon icon-education" aria-hidden="true"></span>
+          <h3>Medical education</h3>
+          <p>Interactive 3D anatomy and visual explanations for learners and educators.</p>
+        </article>
+        <article>
+          <span class="expertise-icon icon-industry" aria-hidden="true"></span>
+          <h3>Industrial training</h3>
+          <p>Spatial walkthroughs that make equipment and process flows easier to understand.</p>
+        </article>
+        <article>
+          <span class="expertise-icon icon-spatial" aria-hidden="true"></span>
+          <h3>XR prototyping</h3>
+          <p>Interaction and simulation prototypes for headsets and mobile browsers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio" id="work" aria-labelledby="work-title">
+      <div class="shell section">
+        <div class="work-heading">
+          <div><p class="eyebrow">Portfolio</p><h2 id="work-title">Selected work.</h2></div>
+          <p class="section-deck">Explore projects in anatomy education, industrial AR, and simulation research.</p>
+        </div>
+        <div class="filters" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="education" aria-pressed="false">Education</button>
+          <button type="button" data-filter="industry" aria-pressed="false">Industry</button>
+          <button type="button" data-filter="research" aria-pressed="false">R&amp;D</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="project-grid">
+          <article class="project-card" data-category="education" id="project-anatomy">
+            <details>
+              <summary data-showcase-target="anatomy">
+                <span class="project-visual project-visual-anatomy"><img src="assets/human-anatomy-xr-icon.webp" width="512" height="512" alt="Human Anatomy XR app icon" loading="lazy"></span>
+                <span class="project-meta">Education · VR / MR</span>
+                <span class="project-title">Human Anatomy XR<span class="project-toggle" aria-hidden="true"></span></span>
+                <span class="project-description">An immersive anatomy museum for Meta Quest.</span>
+              </summary>
+              <div class="project-details"><p>Learners can handle individual structures, inspect their relationships, and listen to narration while exploring the body in VR or mixed reality.</p><a class="text-link" href="#anatomy">Explore the showcase</a></div>
+            </details>
+          </article>
+          <article class="project-card" data-category="industry" id="project-industrial">
+            <details>
+              <summary>
+                <span class="project-visual"><img src="assets/industrial.webp" width="941" height="718" alt="" loading="lazy"></span>
+                <span class="project-meta">Industry · WebAR</span>
+                <span class="project-title">Industrial Process Skid<span class="project-toggle" aria-hidden="true"></span></span>
+                <span class="project-description">A browser-based look at industrial equipment.</span>
+              </summary>
+              <div class="project-details"><p>A WebAR project for exploring an agitated reactor and its supporting equipment. Equipment callouts identify components such as valves, gauges, and the control panel.</p><a class="text-link" href="#contact" data-inquiry="Industrial AR inquiry">Discuss an industrial AR project</a></div>
+            </details>
+          </article>
+          <article class="project-card" data-category="research" id="project-surgery">
+            <details>
+              <summary data-showcase-target="surgery">
+                <span class="project-visual"><img src="assets/surgical.webp" width="1440" height="1080" alt="" loading="lazy"></span>
+                <span class="project-meta">R&amp;D · Simulation prototype</span>
+                <span class="project-title">Surgical Simulation<span class="project-toggle" aria-hidden="true"></span></span>
+                <span class="project-description">An early-stage study in VR tissue interaction.</span>
+              </summary>
+              <div class="project-details"><p>A research prototype investigating deformable tissue and instrument interaction for surgical training. The operating-room visual is concept art.</p><a class="text-link" href="#contact" data-inquiry="Simulation research inquiry">Discuss a simulation prototype</a></div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build in XR.</h2>
+          <p>Have an idea for an anatomy, training, or simulation project? Tell us what you’d like people to learn or do.</p>
+          <a class="contact-address" href="mailto:hello@xrviewlabs.com">hello@xrviewlabs.com</a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="contact-row">
+            <label>Your name<input name="name" autocomplete="name" required="" maxlength="100"></label>
+            <label>Your email<input name="email" type="email" autocomplete="email" required="" maxlength="180"></label>
+          </div>
+          <label>What are you working on?<textarea name="message" rows="3" required="" maxlength="2000"></textarea></label>
+          <div class="form-actions">
+            <button class="button" type="submit">Prepare email draft</button>
+            <a class="button button-outline" id="open-inquiry" hidden="">Open in email app</a>
+            <button class="plain-button" id="copy-inquiry" type="button" hidden="">Copy message</button>
+          </div>
+          <p class="form-note" id="form-status" role="status">Review your draft in your email app. Studio inbox pending confirmation.</p>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <a class="brand" href="./" aria-label="XR View Labs home">
-        <span class="brand-mark" aria-hidden="true"><img src="assets/xr-view-labs-logo.webp" alt=""></span>
-        <span>XR VIEW LABS</span>
-      </a>
-      <a href="privacy-policy/">Privacy Policy</a>
+    <div class="shell footer-inner">
+      <a class="brand" href="#top" aria-label="XR VIEW LABS home"><img src="assets/mark.png" width="32" height="32" alt=""><span>XR VIEW LABS</span></a>
+      <p>© 2026 XR VIEW LABS</p>
+      <nav aria-label="Footer navigation"><a href="#work">Projects</a><a href="#contact">Contact</a><a href="privacy/index.html">Privacy policy</a></nav>
     </div>
   </footer>
-  <script>
-    const playAnatomyVideo = document.getElementById('play-anatomy-video');
-    const anatomyMedia = document.getElementById('anatomy-media');
-    const anatomyPoster = document.getElementById('anatomy-poster');
-    const anatomyVideoPlayer = document.getElementById('anatomy-video-player');
-    const anatomyVideoFrame = document.getElementById('anatomy-video-frame');
-
-    playAnatomyVideo.addEventListener('click', (event) => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-
-      event.preventDefault();
-      const showVideo = anatomyMedia.classList.toggle('show-video');
-      anatomyPoster.inert = showVideo;
-      anatomyVideoPlayer.inert = !showVideo;
-      playAnatomyVideo.setAttribute('aria-expanded', String(showVideo));
-      playAnatomyVideo.setAttribute('aria-label', showVideo ? 'Show Human Anatomy poster' : 'Show Human Anatomy video');
-
-      if (!showVideo) {
-        anatomyVideoFrame.replaceChildren();
-        return;
-      }
-
-      const player = document.createElement('iframe');
-      player.title = 'Human Anatomy video on YouTube';
-      player.referrerPolicy = 'strict-origin-when-cross-origin';
-      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      player.allowFullscreen = true;
-      player.src = 'https://www.youtube-nocookie.com/embed/dHQOuCrtSy8?autoplay=1';
-      anatomyVideoFrame.replaceChildren(player);
-    });
-  </script>
 </body>
 </html>
